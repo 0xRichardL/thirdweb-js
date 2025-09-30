@@ -2,7 +2,7 @@ import type { Account } from "../../wallets/interfaces/wallet.js";
 import { decodeJWT } from "./decode-jwt.js";
 import { encodeJWT } from "./encode-jwt.js";
 
-const DEFAULT_EXPIRATION_TIME = 60 * 60 * 24;
+const DEFAULT_EXPIRATION_TIME = 60 * 60 * 24 * 1000; // Expiration time in milliseconds.
 
 export type RefreshJWTParams = {
   account: Account;
